@@ -1,0 +1,14 @@
+.conten{
+    background-color: rgb(228, 3, 3);
+    color: white;
+    padding: 20px 20px;
+}
+.btn{
+    color: #000;
+    background-color: aliceblue;
+    padding: 5px 5px;
+}
+.conten.dark-mode{
+    background-color: #000;
+    color: white;
+}
